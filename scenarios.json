@@ -1,0 +1,52 @@
+{
+  "method": "EphemerisHouses",
+  "scenarios": {
+    "london-placidus": {
+      "question": "What are the house cusps for a London chart?",
+      "read": "Read the 12 cusps in order and the ascendant in angles.",
+      "show": [
+        "houseSystem",
+        "cuspsDegrees",
+        "angles"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "latitude": 51.48,
+        "longitude": 0,
+        "houseSystem": "Placidus",
+        "includeSpeeds": false
+      }
+    },
+    "london-whole-sign": {
+      "question": "How does the same chart look with Whole Sign houses?",
+      "read": "Compare its cusps with the Placidus example.",
+      "show": [
+        "houseSystem",
+        "cuspsDegrees",
+        "angles"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "latitude": 51.48,
+        "longitude": 0,
+        "houseSystem": "WholeSign",
+        "includeSpeeds": false
+      }
+    },
+    "moving-angles": {
+      "question": "How quickly are the London chart angles changing?",
+      "read": "Use the cusp and angle speeds in degrees per day.",
+      "show": [
+        "angleSpeeds",
+        "cuspSpeedsDegreesPerDay"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "latitude": 51.48,
+        "longitude": 0,
+        "houseSystem": "Placidus",
+        "includeSpeeds": true
+      }
+    }
+  }
+}
