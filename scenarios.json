@@ -47,6 +47,38 @@
         "houseSystem": "Placidus",
         "includeSpeeds": true
       }
+    },
+    "new-york-cusps": {
+      "question": "How does the same instant look in New York?",
+      "read": "Compare cusps and angles with the London chart.",
+      "show": [
+        "houseSystem",
+        "cuspsDegrees",
+        "angles"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "latitude": 40.7128,
+        "longitude": -74.006,
+        "houseSystem": "Placidus",
+        "includeSpeeds": false
+      }
+    },
+    "london-equal": {
+      "question": "How does the chart look with equal-size houses?",
+      "read": "Compare the spacing of the cusps with the Placidus result.",
+      "show": [
+        "houseSystem",
+        "cuspsDegrees",
+        "angles"
+      ],
+      "parameters": {
+        "time": "2000-01-01T12:00:00Z",
+        "latitude": 51.48,
+        "longitude": 0,
+        "houseSystem": "Equal",
+        "includeSpeeds": false
+      }
     }
   }
 }
