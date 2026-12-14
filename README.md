@@ -6,6 +6,16 @@ Build an astrology chart wheel. Calculate house cusps, the ascendant, and midhea
 
 **[Try the API builder ↗](https://vedastro.org/Swiss-Ephemeris-House-Cusps-Ascendant-Midheaven-Free-API-Builder.html)** · [Pick a scenario](#-pick-a-scenario) · [Run an example](#-run-an-example) · [Read a result](#-read-a-result)
 
+## How does a birth time set the angles of a chart?
+
+The ascendant is the point of the ecliptic rising on the eastern horizon. The midheaven is defined by the local meridian. An astrology chart uses these angles as landmarks and a selected house system to divide the chart into houses. [Swiss Ephemeris house systems and chart angles](https://www.astro.com/swisseph/swephprg.htm#house-cusp-calculation).
+
+### Comparing house systems
+
+Hold the instant and birthplace fixed while changing the house system. Draw the returned cusps in house order and mark the ascendant and midheaven separately. This lets a chart reader see which boundaries depend on the house convention. At high latitudes, check that the chosen system is defined before drawing its wheel.
+
+For a production integration, see [API pricing and key purchase options](https://vedastro.org/Developer-API-Pricing.html).
+
 ## 🚀 Run an example
 
 Clone this repo, then run either set of commands from its root. The examples use the official SDKs and work on the public free tier. Pick any scenario name from the list below.
